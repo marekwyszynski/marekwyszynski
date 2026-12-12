@@ -1,16 +1,24 @@
-## Hi there 👋
+# Marek Wyszyński
 
-<!--
-**marekwyszynski/marekwyszynski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Quality & reliability for AI systems.** 18 years in QA, DevOps and engineering management, now focused on ML evaluation and MLOps.
 
-Here are some ideas to get you started:
+## Now
+2027: building production-grade skills in ML, LLM evaluation and MLOps.
+Progress: [learning-log](https://github.com/marekwyszynski/learning-log)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+| Project | What it shows | Status |
+|---|---|---|
+| ml-quality-pipeline | data and model testing in CI | planned |
+| gpu-bench | ROCm vs CUDA training and inference benchmarks | planned |
+| llm-eval-harness | regression testing and evaluation of a RAG system | planned |
+| homelab-inference-platform | model serving on k3s with GPU monitoring | planned |
+| test-triage-agent | ML + LLM triage of flaky and failing tests | planned |
+
+## Background
+- ~9 years in QA (manual and automation)
+- Scrum Master
+- Manager of DevOps and QA teams
+
+## Certifications
+Coming in 2027.
